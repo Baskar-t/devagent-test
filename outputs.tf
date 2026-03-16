@@ -1,0 +1,1 @@
+output "instance_id" {\n  value = aws_instance.ec2.id\n}\n\noutput "public_ip" {\n  value = aws_instance.ec2.public_ip\n}\n\noutput "security_group_id" {\n  value = aws_security_group.ec2_sg.id\n}\n

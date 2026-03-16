@@ -1,0 +1,1 @@
+resource "aws_default_vpc" "default" {}\n\nresource "aws_default_subnet" "default_az1" {\n  availability_zone = "${var.aws_region}a"\n}\n

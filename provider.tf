@@ -1,0 +1,1 @@
+terraform {\n  required_version = ">= 1.3.0"\n  required_providers {\n    aws = {\n      source  = "hashicorp/aws"\n      version = "~> 5.0"\n    }\n  }\n}\n\nprovider "aws" {\n  region = var.aws_region\n}\n
