@@ -1,0 +1,1 @@
+# FastAPI service to manage employee expenses with create and list expense APIs\n\n## Overview\nThis service implements goal-specific APIs for expense.\n\n## Run\n```bash\nuvicorn main:app --reload\n```\n\n## Routes\n- POST /expenses\n- GET /expenses\n
