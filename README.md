@@ -1,0 +1,1 @@
+# modular SaaS application with API and reporting\n\n## Overview\nThis service implements goal-specific APIs for report.\n\n## Run\n```bash\nuvicorn main:app --reload\n```\n\n## Routes\n- POST /reports\n- GET /reports\n
